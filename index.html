@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Простий список задач</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>Простий список задач</h1>
+        <p>Вебзастосунок з використанням HTML, CSS, JavaScript, Git та GitHub</p>
+
+        <nav>
+            <a href="index.html">Список задач</a>
+            <a href="password.html">Генератор паролів</a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Додати нову задачу</h2>
+
+            <div class="task-form">
+                <input 
+                    type="text" 
+                    id="taskInput" 
+                    placeholder="Наприклад: вивчити JavaScript"
+                >
+                <button id="addTaskBtn">Додати</button>
+            </div>
+
+            <p class="hint">
+                Введіть текст задачі та натисніть кнопку “Додати”.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Мої задачі</h2>
+
+            <ul id="taskList" class="task-list"></ul>
+
+            <p id="emptyMessage" class="empty-message">
+                Список задач порожній.
+            </p>
+
+            <button id="clearCompletedBtn" class="secondary-button">
+                Видалити виконані задачі
+            </button>
+        </section>
+
+        <section class="card">
+            <h2>Що демонструє цей застосунок</h2>
+
+            <ul>
+                <li>Використання змінних JavaScript.</li>
+                <li>Створення функцій.</li>
+                <li>Роботу з масивами.</li>
+                <li>Використання умовного оператора <code>if / else</code>.</li>
+                <li>Використання циклу <code>forEach</code>.</li>
+                <li>Роботу з DOM-елементами.</li>
+                <li>Збереження даних у <code>localStorage</code>.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Володимир Стасюк. Лабораторна робота з HTML, CSS і JavaScript.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
